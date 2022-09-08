@@ -24,8 +24,8 @@ Before starting coding, I read lots of documents to find the most suitable tool.
 
 ## What’s Next
 
-- Plotting 3D cube and curtain using Plotly
-- Creating a flexible view like the bird's eye view
+- [Plotting 3D cube and curtain using Plotly](https://github.com/OSOceanAcoustics/echoshader/issues/51)
+- [Creating a flexible view like the bird's eye view](https://github.com/OSOceanAcoustics/echoshader/issues/59)
 - Superimposing a bathymetry surface together with the curtain
 
 ## Acknowledgements
